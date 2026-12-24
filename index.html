@@ -325,7 +325,7 @@ footer{position:relative}
     mbody.innerHTML = `<div class="${fr.className} mframe">${fr.innerHTML}</div><div class="mtext">` +
       `<div class="mrow mfirst"><div><img src="logos/${f}.svg" alt="${name}" style="height:30px;max-width:150px;width:auto;filter:brightness(0)"></div><div class="mv">${c.desc}${c.achs ? `<div class="machs">${c.achs.map(a => `<a class="mach" href="${a.u}" target="_blank" rel="noopener"><span>${laurel}</span><span><img class="mseal" src="${a.img}" alt="${a.alt}"></span><span class="r">${laurel}</span></a>`).join('')}</div>` : ''}</div></div>` +
       row('The beginning', c.goal) +
-      row('The result', c.result) + impact(name) + nav(f) + '</div>';
+      row('The result', c.result) + /* impact(name) + */ nav(f) + '</div>';
     modal.classList.add('open'); document.documentElement.classList.add('mo');
     mbody.querySelectorAll('video').forEach(v => v.play().catch(() => {}));
     modal.querySelector('.mx').focus();
